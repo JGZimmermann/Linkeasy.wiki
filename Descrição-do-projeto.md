@@ -7,9 +7,13 @@ O Linkeasy é um projeto voltado para a criação de um repositório de links ú
 **Descrição do Sistema:**
 
 Um usuário poderá se cadastrar na plataforma utilizando o e-mail institucional.
+
 Os usuários poderão cadastrar links, cada link cadastrado será acompanhado de uma descrição, além de categorias relacionadas às matérias em que o conteúdo pode ser útil. 
+
 Os usuários poderão pesquisar e filtrar links por assunto e pela categoria relacionada à uma matéria.
+
 Os usuários poderão indicar e realizar alterações em links já cadastrados, onde o usuário que o cadastrou poderá aceitar ou recusar a alteração.
+
 Os administradores poderão remover e editar qualquer link cadastrado, aceitar ou recusar alterações sugeridas e suspender temporariamente usuários.
 
 
