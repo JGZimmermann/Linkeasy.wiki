@@ -1,3 +1,5 @@
 **Requisitos Técnicos:**
 
-PHP, MySQL, Github
+* PHP
+* MySQL
+* Bootstrap
