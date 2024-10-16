@@ -9,13 +9,15 @@ O Linkeasy é um projeto voltado para a criação de um repositório de links ú
 Um usuário poderá se cadastrar na plataforma utilizando o e-mail institucional.
 
 Usuários poderão: 
-* Cadastrar links, cada link cadastrado será acompanhado de uma descrição, além de categorias relacionadas às matérias em que o conteúdo pode ser útil. 
-* Pesquisar e filtrar links por assunto e pela categoria relacionada à uma matéria.
-* Indicar e realizar alterações em links já cadastrados, onde o usuário que o cadastrou poderá aceitar ou recusar a alteração.
+* Cadastrar links, cada link cadastrado terá uma descrição, e categorias relacionadas às matérias em que o conteúdo possa ser útil;
+* Pesquisar e filtrar links por assunto e pela categoria relacionada à uma matéria;
+* Realizar alterçaões e excluir os seus links cadastras;
+* Indicar alterações em links cadastrados por outros usuários; 
+* Aceitar ou recusar alteração sugeridas por outros usuários.
 
 Os administradores poderão:
-* Remover e editar qualquer link cadastrado
-* Aceitar ou recusar alterações sugeridas
+* Remover e editar qualquer link cadastrado;
+* Aceitar ou recusar alterações sugeridas;
 * Suspender temporariamente usuários.
 
 
