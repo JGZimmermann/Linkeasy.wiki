@@ -38,6 +38,7 @@ Benefícios para o Professor:
 * Praticidade na organização de materiais
 * Interação e colaboração
 
+***
 
 **Requisitos Técnicos:**
 
