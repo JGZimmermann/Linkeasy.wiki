@@ -1,7 +1,6 @@
 **O tema do Sistema:**
 
-Identifique um problema real que pode ser solucionado por meio de um sistema web. Justifique a escolha do tema, explicando sua relevância e impacto.
-
+   O Linkeasy é um projeto voltado para a criação de um repositório de links úteis, especificamente para as disciplinas do curso de Tecnologia em Sistemas para Internet (TSI) na UTFPR. O objetivo é facilitar a distribuição e o acesso ao conhecimento entre os estudantes do curso, tornando o processo de aprendizado mais prático e acessível.
 
 **Descrição do Sistema:**
 
