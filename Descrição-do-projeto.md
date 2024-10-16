@@ -14,7 +14,18 @@ Os usuários poderão pesquisar e filtrar links por assunto e pela categoria, fa
 
 **Impacto Esperado:**
 
-Discuta os benefícios que o sistema trará para os usuários e para a organização ou comunidade onde ele será aplicado. Como ele impactará o dia a dia das pessoas envolvidas?
+O sistema permitirá que os alunos tenham acesso de maneira simplificada a materiais de estudo relevantes, seja para as disciplinas que estão cursando ou para aquelas que despertam seu interesse. Esse recurso é especialmente útil em cursos como TSI, onde a atualização constante de conhecimentos e tecnologias é essencial.
+
+Benefícios para o Aluno:
+* Acesso centralizado a recursos
+* Economia de tempo
+* Colaboração entre alunos
+* Apoio no aprendizado
+
+Benefícios para o Professor:
+* Facilitação de ensino
+* Praticidade na organização de materiais
+* Interação e colaboração
 
 
 **Requisitos Técnicos:**
