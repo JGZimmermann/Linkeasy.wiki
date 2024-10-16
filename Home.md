@@ -2,7 +2,7 @@ Bem-vindo ao Linkeasy, um programa web desenvolvido para facilitar o acesso a ma
 
 ***
 
-Sumário
+**Sumário**
 
 1. [Apresentação do sistema](https://github.com/JGZimmermann/Linkeasy/wiki/Apresenta%C3%A7%C3%A3o-do-sistema)
 2. [Descrição do projeto](https://github.com/JGZimmermann/Linkeasy/wiki/Descri%C3%A7%C3%A3o-do-projeto)
