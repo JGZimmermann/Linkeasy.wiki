@@ -11,4 +11,5 @@ Bem-vindo ao Linkeasy, um programa web desenvolvido para facilitar o acesso a ma
 3. [Impacto do Sistema](https://github.com/JGZimmermann/Linkeasy/wiki/Impacto-do-Sistema)
 4. [Requisitos do sistema](https://github.com/JGZimmermann/Linkeasy/wiki/Requisitos-do-sistema)
 5. [Colaboradores do projeto](https://github.com/JGZimmermann/Linkeasy/wiki/Colaboradores-do-projeto)
-6. [Vídeo sobre o tema e descrição](https://youtu.be/YQr2d59i7yU)
+6. [Diagrama de atividades](https://github.com/JGZimmermann/Linkeasy/wiki/Diagrama-de-Atividades)
+7. [Vídeo sobre o tema e descrição](https://youtu.be/YQr2d59i7yU)
