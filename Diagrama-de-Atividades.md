@@ -1,1 +1,1 @@
-[Diagrama](https://drive.google.com/file/d/1bFnQV4VgIgvCVzDXO8a2uL2U7sH_K5p_/view?usp=sharing)
+![Diagrama](https://drive.google.com/uc?export=view&id=1Lh8biDnfJtKq5KRGpGPO_wuDSRG8RIy2)
