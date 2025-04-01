@@ -13,4 +13,4 @@ Bem-vindo ao Linkeasy, um programa web desenvolvido para facilitar o acesso a ma
 5. [Colaboradores do projeto](https://github.com/JGZimmermann/Linkeasy/wiki/Colaboradores-do-projeto)
 6. [Diagrama de atividades](https://github.com/JGZimmermann/Linkeasy/wiki/Diagrama-de-Atividades)
 7. [Modelo Banco de Dados](https://github.com/JGZimmermann/Linkeasy/wiki/Modelo-Bando-de-Dados)
-8. [Vídeo sobre o tema e descrição](https://youtu.be/YQr2d59i7yU)
+8. [Vídeo sobre o tema e descrição](https://youtu.be/xwc6XnDTErE)
