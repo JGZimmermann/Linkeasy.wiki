@@ -1,3 +1,3 @@
 **Colaboradores do Projeto**
 
-Alunos : José Eduardo Giannini Zimmermann e André Serpa de Lima Plewka
+Alunos : José Eduardo Giannini Zimmermann e Emanuel dos Santos Kanetchny
